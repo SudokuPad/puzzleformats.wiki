@@ -4,4 +4,4 @@ Initial collection of ideas and concepts.
 * [SCL Puzzle Format](scl-puzzle-format)
 
 ## Fragments
-* [Meta Data](metadata)
+* [Metadata](metadata)
