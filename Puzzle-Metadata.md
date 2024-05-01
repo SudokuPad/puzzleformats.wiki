@@ -13,4 +13,4 @@
    * Non-profit/free only
 
 ## Puzzle Usage License
-It may be necessary to create a set of licenses for puzzles similar to open/closed source licenses to specify the rights solvers, other setters, and tool and app developers are granted for specific puzzles.
+It may be necessary to create a set of licenses for puzzles similar to open/closed source licenses to specify the rights solvers, other setters, and tool and app developers are granted for a puzzle.
